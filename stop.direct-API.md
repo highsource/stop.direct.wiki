@@ -6,7 +6,8 @@ Searches for the stops to the given coordinates.
 
 Endpoint:
 
-* `https://stop.direct/stops?lon={lon}&lat={lat}&agencyIds={agencyIds}&maxDistance={maxDistance}&maxCount={maxCount}`, ex. https://stop.direct/stops?lon=8.6789481&lat=50.2272327&includeAgencyIds=db,rmv&maxDistance=3000&maxCount=3
+* `https://stop.direct/stops?lon={lon}&lat={lat}&includeAgencyIds={includeAgencyIds}&excludeAgencyIds={excludeAgencyIds}&maxDistance={maxDistance}&maxCount={maxCount}`.  
+Ex. https://stop.direct/stops?lon=8.6789481&lat=50.2272327&includeAgencyIds=db,rmv&maxDistance=3000&maxCount=3
 
 Parameters:
 * `lon` - longitude.
